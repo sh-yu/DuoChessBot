@@ -1,0 +1,29 @@
+{
+  "reason": "promotion_piece_uncertain",
+  "regions": [
+    [
+      2137,
+      425,
+      514
+    ],
+    [
+      2987,
+      125,
+      280
+    ]
+  ],
+  "flips": [
+    false,
+    false
+  ],
+  "auto_direction": true,
+  "move": null,
+  "expected": [],
+  "changes": [
+    [],
+    [
+      "b7",
+      "b8"
+    ]
+  ]
+}

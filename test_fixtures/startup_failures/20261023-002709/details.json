@@ -1,0 +1,44 @@
+{
+  "reason": "target_obscured",
+  "regions": [
+    [
+      2581,
+      420,
+      585
+    ],
+    [
+      1007,
+      191,
+      423
+    ]
+  ],
+  "flips": [
+    true,
+    true
+  ],
+  "auto_direction": true,
+  "move": "e2e4",
+  "expected": [
+    "e2",
+    "e4"
+  ],
+  "changes": [
+    [],
+    [
+      "a1",
+      "a2",
+      "a8",
+      "b1",
+      "d1",
+      "e1",
+      "e2",
+      "e4",
+      "e5",
+      "e7",
+      "f1",
+      "g1",
+      "g8",
+      "h1"
+    ]
+  ]
+}

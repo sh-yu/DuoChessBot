@@ -1,0 +1,38 @@
+{
+  "reason": "confirmation_timeout",
+  "regions": [
+    [
+      2137,
+      425,
+      514
+    ],
+    [
+      2987,
+      125,
+      280
+    ]
+  ],
+  "flips": [
+    true,
+    true
+  ],
+  "auto_direction": true,
+  "move": "a2a1",
+  "expected": [
+    "a1",
+    "a2"
+  ],
+  "changes": [
+    [
+      "a1",
+      "a2",
+      "a3",
+      "b3",
+      "b4",
+      "c2",
+      "c3",
+      "d3"
+    ],
+    []
+  ]
+}

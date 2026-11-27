@@ -1,0 +1,35 @@
+{
+  "reason": "source_changed",
+  "regions": [
+    [
+      2137,
+      425,
+      514
+    ],
+    [
+      2987,
+      125,
+      280
+    ]
+  ],
+  "flips": [
+    true,
+    true
+  ],
+  "auto_direction": true,
+  "move": "e7h7",
+  "expected": [
+    "e7",
+    "h7"
+  ],
+  "changes": [
+    [
+      "e7",
+      "h7"
+    ],
+    [
+      "e7",
+      "h7"
+    ]
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "reason": "unrecognized_move",
+  "regions": [
+    [
+      2137,
+      425,
+      514
+    ],
+    [
+      2987,
+      125,
+      280
+    ]
+  ],
+  "effective_regions": [
+    [
+      2137.6,
+      423.1,
+      514.0
+    ],
+    [
+      2982.5,
+      121.5,
+      287.70000000000005
+    ]
+  ],
+  "flips": [
+    false,
+    false
+  ],
+  "auto_direction": true,
+  "move": null,
+  "expected": [],
+  "changes": [
+    [],
+    [
+      "g8"
+    ]
+  ]
+}
